@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cominators</title>
+  <style>
+    /* div p { includes all p tags that are inside of div elements 
+      color: green;
+    } */
+
+    /* this is going to target all direct paragraph children inside of a div element */
+    /* div > p { 
+      color: blue;
+    } */
+
+    /* only styles the first p after the h2 */
+    h2 + p {
+      color: purple;
+    }
+
+    /* styles all p tags after the h2 */
+    h2 ~ p {
+      color: orange;
+    }
+
+  </style>
+</head>
+<body>
+  <!-- <div>
+    <p>This is inside of a div</p>
+  </div>
+
+  <div>
+    <p>Direct child</p>
+    <section>
+      <p>Not a  direct child</p>
+    </section>
+  </div>
+
+  <h2>heading</h2>
+  <p>this is selected</p>
+  <p>this is not</p> -->
+
+  <h2>heading</h2>
+  <p>the first paragraph </p>
+  <p>the second paragraph </p>
+</body>
+</html>
